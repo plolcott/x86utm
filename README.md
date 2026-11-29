@@ -4,8 +4,8 @@ Halting Problem proof to be concretely examined at the <br>
 level of the C programming language. 
 
 When we compute the mapping from input D to the actual<br>
-behavior that D specifies then H(D) is computable even<br>
-within the Halting Problem decider/input pair. 
+behavior that D specifies AS AN INPUT then H(D) is computable<br> 
+even within the Halting Problem decider/input pair. 
 
 **The limits of Computation defined --- Axiom 1**<br>
 Turing equivalent Post canonical systems and semi-Thue<br>
