@@ -50,8 +50,7 @@ very extremely close attention to every single detail.<br>
 
 When we compute the mapping from input D to the actual<br> 
 behavior that D specifies AS AN INPUT then H(D) is <br> 
-computable even within the Halting Problem decider/input<br>  
-pair.
+computable even within the Halting Problem decider/input<br>pair.
 
 ====
 
