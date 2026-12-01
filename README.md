@@ -25,7 +25,7 @@ guesses that happen to be correct are excluded.
 
 Because of this the output of a Decider must come<br> 
 from only (finite string transformation / inference steps)<br> 
-to finite strings AS INPUTS that are relevant to the<br> 
+to finite strings **as inputs** that are relevant to the<br> 
 decision criteria.
 
 **Halt Decider Defined --- Axiom 3** <br>
