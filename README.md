@@ -4,49 +4,49 @@ Halting Problem proof to be concretely examined at the <br>
 level of the C programming language. 
 
 **The limits of Computation defined --- Axiom 1**<br>
-Turing equivalent Post canonical systems and semi-Thue
-systems are simplified and made generic as follows:
-All Turing equivalent computations can be reduced to
-applying (some kind of) finite string transformation rules
+Turing equivalent Post canonical systems and semi-Thue<br> 
+systems are simplified and made generic as follows:<br> 
+All Turing equivalent computations can be reduced to<br> 
+applying (some kind of) finite string transformation rules<br> 
 to finite string inputs to derive any and all outputs.
 
 **Decider Defined --- Axiom 2**<br>
-All decisions by anyone or anything inherently require
-applying inference steps that are relevant to a decision
+All decisions by anyone or anything inherently require<br> 
+applying inference steps that are relevant to a decision<br> 
 criteria.
 
-Ignoring this and defining deciders as black boxes
-does not make it go away. It merely hides important
+Ignoring this and defining deciders as black boxes<br> 
+does not make it go away. It merely hides important<br> 
 details.
 
-Axiom 2 is inherently required providing only the
-steps necessary to make any actual decision. Wild
+Axiom 2 is inherently required providing only the<br> 
+steps necessary to make any actual decision. Wild<br> 
 guesses that happen to be correct are excluded.
 
-Because of this the output of a Decider must come
-from only (finite string transformation / inference steps)
-to finite strings AS INPUTS that are relevant to the
+Because of this the output of a Decider must come<br> 
+from only (finite string transformation / inference steps)<br> 
+to finite strings AS INPUTS that are relevant to the<br> 
 decision criteria.
 
 **Halt Decider Defined --- Axiom 3** <br>
-For halt deciders relevance requires that these inference
-steps be restricted to the operational semantics of the
+For halt deciders relevance requires that these inference<br> 
+steps be restricted to the operational semantics of the<br> 
 language of computation of the input.
 
-Axiom 3 is also inherently required for halt deciders
-because they must examine behavior. If a halt decider
-merely counted the string length it would be using
+Axiom 3 is also inherently required for halt deciders<br> 
+because they must examine behavior. If a halt decider<br> 
+merely counted the string length it would be using<br> 
 an irrelevant decision criteria.
 
-When axioms 1-3 are inherently true then they specify
-that the mapping from the input D to halt decider H(D)
-can be correctly computed on the basis of D simulated 
+When axioms 1-3 are inherently true then they specify<br> 
+that the mapping from the input D to halt decider H(D)<br> 
+can be correctly computed on the basis of D simulated <br> 
 by H. 
 
-The above is from 28 years of primary research by  
-reverse-engineering from  first principles and has been 
-fully operational software for four years. Please pay 
-very extremely close attention to every single detail.
+The above is from 28 years of primary research by  <br> 
+reverse-engineering from  first principles and has been <br> 
+fully operational software for four years. Please pay <br> 
+very extremely close attention to every single detail.<br> 
 
 ====
 
