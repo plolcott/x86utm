@@ -52,35 +52,6 @@ very extremely close attention to every single detail.<br>
 
 
 
-When we compute the mapping from input D to the actual<br>
-behavior that D specifies AS AN INPUT then H(D) is computable<br> 
-even within the Halting Problem decider/input pair. 
-
-**The limits of Computation defined --- Axiom 1**<br>
-Turing equivalent Post canonical systems and semi-Thue<br>
-systems are simplified and made generic as follows:<br> 
-All Turing equivalent computations can be reduced to<br>
-applying (some kind of) finite string transformation rules<br> 
-to finite string inputs to derive any and all outputs.
-
-**Decider Defined --- Axiom 2**<br>
-All decisions by anyone or anything inherently require <br>
-applying inference steps that are relevant to a decision <br>
-criteria.
-
-Ignoring this and defining deciders as black boxes <br>
-does not make it go away. It merely hides important<br>
-details. 
-
-Because of this the output of a Decider must come <br>
-from only (finite string transformation / inference steps) <br>
-to finite strings AS INPUTS that are relevant to the <br>
-decision criteria.
-
-**Halt Decider Defined --- Axiom 3**<br>
-For halt deciders  relevance requires that these inference <br>
-steps be restricted to the operational semantics of the <br>
-language of computation of the input.
 
 **Simulating Halt Decider Defined --- Axiom 4**<br>
 Input D is the source code of a language of computation.<br>
