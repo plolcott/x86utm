@@ -48,6 +48,11 @@ reverse-engineering from  first principles and has been <br>
 fully operational software for four years. Please pay <br> 
 very extremely close attention to every single detail.<br> 
 
+When we compute the mapping from input D to the actual<br> 
+behavior that D specifies AS AN INPUT then H(D) is <br> 
+computable even within the Halting Problem decider/input<br>  
+pair.
+
 ====
 
 
