@@ -162,8 +162,8 @@ Linz encodes his embedding of his machine H as Ĥq0<br>
 Linz calls the finite string input to Ĥ: Wm
 
 **From the bottom of page 319**<br>
-q0 Wm Wm ⊢* Ĥq0 Wm Wm ⊢* Ĥ.∞ // accept state<br>
-q0 Wm Wm ⊢* Ĥq0 Wm Wm ⊢* Ĥ.qn // reject state<br>
+q0 Wm ⊢* Ĥq0 Wm Wm ⊢* Ĥ.∞  // accept state<br>
+q0 Wm ⊢* Ĥq0 Wm Wm ⊢* Ĥ.qn // reject state<br>
 
 **has been adapted to this**<br>
 Ĥ.q0 ⟨Ĥ⟩ ⊢* Ĥ.embedded_H ⟨Ĥ⟩ ⟨Ĥ⟩ ⊢* Ĥ.∞, // accept state<br>
