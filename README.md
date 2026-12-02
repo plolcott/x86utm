@@ -178,7 +178,7 @@ the behavior of the executable process that calls it Ĥ.q0 ⟨Ĥ⟩.
 When we toss that out on its ass because Turing computable<br>
 functions only operate on finite string inputs we get: <br>
 
-**Simulation Invariant** (UTM based Ĥ.embedded_H)<br>
+**Simulation Invariant** (UTM based Ĥ.embedded_H)<br> 
 (a) Ĥ copies its input ⟨Ĥ⟩<br>
 (b) Ĥ invokes embedded_H ⟨Ĥ⟩ ⟨Ĥ⟩<br>
 (c) embedded_H simulates ⟨Ĥ⟩ ⟨Ĥ⟩ ... 
