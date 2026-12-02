@@ -3,6 +3,14 @@ The x86UTM operating system enables every detail of the <br>
 Halting Problem proof to be concretely examined at the <br> 
 level of the C programming language. 
 ```
+_Infinite_Recursion()
+[00002076] 55             push ebp
+[00002077] 8bec           mov ebp,esp
+[00002079] e8f8ffffff     call 00002076
+[0000207e] 5d             pop ebp
+[0000207f] c3             ret
+Size in bytes:(0010) [0000207f]
+
 void Infinite_Recursion()
 {
   Infinite_Recursion(); 
