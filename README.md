@@ -181,7 +181,7 @@ functions only operate on finite string inputs we get: <br>
 **Simulation Invariant** (UTM based Ĥ.embedded_H)<br>
 (a) Ĥ copies its input ⟨Ĥ⟩<br>
 (b) Ĥ invokes embedded_H ⟨Ĥ⟩ ⟨Ĥ⟩<br>
-(c) embedded_H simulates ⟨Ĥ⟩ ⟨Ĥ⟩
+(c) embedded_H simulates ⟨Ĥ⟩ ⟨Ĥ⟩ ... 
 
 A **Post canonical system**, also known as a Post production<br>
 system, as created by Emil Post, is a string-manipulation<br> 
