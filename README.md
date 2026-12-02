@@ -2,6 +2,20 @@
 The x86UTM operating system enables every detail of the <br> 
 Halting Problem proof to be concretely examined at the <br> 
 level of the C programming language. 
+```
+void Infinite_Recursion()
+{
+  Infinite_Recursion(); 
+  return;
+}
+```
+To compute the mapping from its input static finite <br>
+string of the C source code of Infinite_Recursion <br>
+C interpreter based termination analyzer HHH must <br>
+simulate Infinite_Recursion according to the <br>
+operational semantics of C and detect the repeating<br>
+state that cannot possibly reach the simulated final<br> 
+state of Infinite_Recursion. 
 
 **The limits of Computation defined --- Axiom 1**<br>
 Turing equivalent Post canonical systems and semi-Thue<br> 
