@@ -5,7 +5,7 @@ level of the C programming language.
 
 This shows how HHH(Infinite_Recursion) computes the <br>
 mapping from its input to the behavior that this source<br>
-specifies.<br>
+specifies.
 
 ```
 _Infinite_Recursion()
@@ -29,6 +29,15 @@ simulate Infinite_Recursion according to the <br>
 operational semantics of C and detect the repeating<br>
 state that cannot possibly reach the simulated final<br> 
 state of Infinite_Recursion. 
+
+**General Principle of Halt Deciders**<br>
+P simulated by HHH according to the operational<br> 
+semantics of the language of computation of P<br> 
+defines the only sequence of steps that can<br> 
+possibly be [CORRECLY] computed from the input<br> 
+to HHH(P) to the behavior that this input P <br> 
+specifies.
+
 
 **The limits of Computation defined --- Axiom 1**<br>
 Turing equivalent Post canonical systems and semi-Thue<br> 
