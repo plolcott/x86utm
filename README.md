@@ -40,8 +40,8 @@ specifies.
 
 **Every halt decider is only asked the question**<br>
 Does the computed mapping from input finite string<br> 
-P to the actual behavior actually specified by this<br> 
-input finite string P reach its own final state? 
+P to the actual behavior actually specified by<br> 
+this input finite string P reach its own final state? 
 
 **The limits of Computation defined --- Axiom 1**<br>
 Turing equivalent Post canonical systems and semi-Thue<br> 
