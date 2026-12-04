@@ -34,7 +34,7 @@ state of Infinite_Recursion.
 P simulated by HHH according to the operational<br> 
 semantics of the language of computation of P<br> 
 defines the only sequence of steps that can<br> 
-possibly be [CORRECLY] computed from the input<br> 
+possibly be [CORRECTLY] computed from the input<br> 
 to HHH(P) to the behavior that this input P <br> 
 specifies.
 
