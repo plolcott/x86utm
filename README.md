@@ -39,7 +39,7 @@ to HHH(P) to the behavior that this input P <br>
 specifies.
 
 **Every halt decider is only asked the question**<br>
-Does the computed mapping from input finite string<br> 
+Does mapping computed by H from input finite string<br> 
 P to the actual behavior actually specified by<br> 
 this input finite string P reach its own final state? 
 
