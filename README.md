@@ -30,6 +30,11 @@ operational semantics of C and detect the repeating<br>
 state that cannot possibly reach the simulated final<br> 
 state of Infinite_Recursion. 
 
+**Every halt decider is only asked the question**<br>
+Does mapping computed by H from input finite string<br> 
+P to the actual behavior actually specified by<br> 
+this input finite string P reach its own final state? 
+
 **General Principle of Halt Deciders**<br>
 P simulated by HHH according to the operational<br> 
 semantics of the language of computation of P<br> 
@@ -37,11 +42,6 @@ defines the only sequence of steps that can<br>
 possibly be [CORRECTLY] computed from the input<br> 
 to HHH(P) to the behavior that this input P <br> 
 specifies.
-
-**Every halt decider is only asked the question**<br>
-Does mapping computed by H from input finite string<br> 
-P to the actual behavior actually specified by<br> 
-this input finite string P reach its own final state? 
 
 **The limits of Computation defined --- Axiom 1**<br>
 Turing equivalent Post canonical systems and semi-Thue<br> 
