@@ -248,3 +248,6 @@ https://www.researchgate.net/publication/307509556_Self_Modifying_Turing_Machine
 
 The idea is that when Linz H is embedded within Linz Ĥ
 it can erase the infinite loop at its accept state. 
+
+The key most important aspect is how this Linz H has
+access to its own machine description. 
