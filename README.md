@@ -240,3 +240,11 @@ steps must be applied on the basis of a decision criteria. <br>
 Deciders only apply finite string transformation/inference<br>
 steps to their finite strings AS INPUTS and must only apply<br>
 inference steps that are relevant to the decision criterion.<br>
+
+
+Notes to myself 
+Self Modifying Turing Machine (SMTM) Solution to the Halting Problem (concrete example)
+https://www.researchgate.net/publication/307509556_Self_Modifying_Turing_Machine_SMTM_Solution_to_the_Halting_Problem_concrete_example 
+
+The idea is that when Linz H is embedded within Linz Ĥ
+it can erase the infinite loop at its accept state. 
