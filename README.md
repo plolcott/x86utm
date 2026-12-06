@@ -251,3 +251,40 @@ it can erase the infinite loop at its accept state.
 
 The key most important aspect is how this Linz H has
 access to its own machine description. 
+
+```
+_DD()
+[000020ce] 55             push ebp
+[000020cf] 8bec           mov ebp,esp
+[000020d1] 51             push ecx
+[000020d2] 68ce200000     push 000020ce  ; push DD
+[000020d7] e8c2fbffff     call 00001c9e  ; call HHH
+[000020dc] 83c404         add esp,+04
+[000020df] 8945fc         mov [ebp-04],eax
+[000020e2] 837dfc00       cmp dword [ebp-04],+00
+[000020e6] 7402           jz 000020ea
+[000020e8] ebfe           jmp 000020e8
+[000020ea] 8b45fc         mov eax,[ebp-04]
+[000020ed] 8be5           mov esp,ebp
+[000020ef] 5d             pop ebp
+[000020f0] c3             ret
+Size in bytes:(0035) [000020f0]
+
+ machine   stack     stack     machine        assembly
+ address   address   data      code           language
+ ========  ========  ========  ============== =============
+Begin Local Halt Decider Simulation   Execution Trace Stored at:11380a
+[000020ce][001137fa][001137fe] 55             push ebp
+[000020cf][001137fa][001137fe] 8bec           mov ebp,esp
+[000020d1][001137f6][00103802] 51             push ecx
+[000020d2][001137f2][000020ce] 68ce200000     push 000020ce ; push DD
+[000020d7][001137ee][000020dc] e8c2fbffff     call 00001c9e ; call HHH
+New slave_stack at:14e22a
+[000020ce][0015e222][0015e226] 55             push ebp
+[000020cf][0015e222][0015e226] 8bec           mov ebp,esp
+[000020d1][0015e21e][0014e22a] 51             push ecx
+[000020d2][0015e21a][000020ce] 68ce200000     push 000020ce ; push DD
+[000020d7][0015e216][000020dc] e8c2fbffff     call 00001c9e ; call HHH
+Local Halt Decider: Infinite Recursion Detected Simulation Stopped
+
+```
