@@ -50,6 +50,13 @@ All Turing equivalent computations can be reduced to<br>
 applying (some kind of) finite string transformation rules<br> 
 to finite string inputs to derive any and all outputs.
 
+**The limits of Halt Deciders defined --- Axiom 2**<br>
+The only possible correct mapping that halt decider H(P)<br>
+can compute from its input P to the sequence of steps of P<br>
+specified by this input is P simulated by H according to<br>
+the operational semantics of the language of computation of DD. 
+
+
 **Decider Defined --- Axiom 2**<br>
 All decisions by anyone or anything inherently require<br> 
 applying inference steps that are relevant to a decision<br> 
@@ -130,10 +137,6 @@ int HHH(ptr P);
 12 }
 ```
 
-The only possible correct mapping that HHH(DD) can compute<br>
-from its input DD to the sequence of steps of DD specified <br>
-by this input is DD simulated by HHH according to the<br>
-operational semantics of the language of computation of DD. 
 
 **Simulation Trace**<br>
 Line 11: main() invokes HHH(DD);<br>
