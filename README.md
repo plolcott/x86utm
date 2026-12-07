@@ -152,7 +152,7 @@ Line 11: main() invokes HHH(DD);<br>
 Line 03: DD calls HHH(DD); HHH simulates DD;<br>
 &nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD; ... 
 
 A simulating halt decider H simulates its input D <br>
 until it correctly detects a repeating state that <br>
