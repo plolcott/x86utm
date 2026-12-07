@@ -53,9 +53,9 @@ to finite string inputs to derive any and all outputs.
 **The limits of Halt Deciders defined --- Axiom 2**<br>
 The only possible correct mapping that halt decider <br>
 H(P) can compute from its input P to the sequence of <br>
-steps that P actually specifies is P simulated by H <br>
-according the operational semantics of the language <br>
-of computation of P. 
+steps that P actually specifies must be consistent with<br> 
+the steps derived from P simulated by H according the <br>
+operational semantics of the language of computation of P. 
 
 All rebuttals require showing a correct mapping from <br>
 a concrete instance of input to H(P) that specifies a <br>
