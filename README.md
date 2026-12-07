@@ -61,7 +61,7 @@ All rebuttals require showing a correct mapping from <br>
 a concrete instance of input to H(P) that specifies a <br>
 different sequence of steps than P simulated by H <br>
 according the operational semantics of the language of<br> 
-computation of p. 
+computation of P. 
 
 
 **Decider Defined --- Axiom 2**<br>
