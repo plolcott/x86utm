@@ -57,10 +57,11 @@ steps that P actually specifies is P simulated by H <br>
 according the operational semantics of the language <br>
 of computation of DD. 
 
-All rebuttals require showing a correct mapping from a <br> 
-concrete instance of input to H(P) that specifies a different<br>  
-sequence of steps than P simulated by H according the <br> 
-operational semantics of the language of computation of p. 
+All rebuttals require showing a correct mapping from <br>
+a concrete instance of input to H(P) that specifies a <br>
+different sequence of steps than P simulated by H <br>
+according the operational semantics of the language of<br> 
+computation of p. 
 
 
 **Decider Defined --- Axiom 2**<br>
