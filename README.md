@@ -61,8 +61,8 @@ All rebuttals require showing a correct mapping from <br>
 a concrete instance of input to H(P) that specifies a <br>
 different sequence of steps than P simulated by H <br>
 according the operational semantics of the language of<br> 
-computation of P. This rebuttal cannot commit the strawman
-deception of referring to the computed mapping from the 
+computation of P. This rebuttal cannot commit the strawman<br>
+deception of referring to the computed mapping from the <br>
 input of UTM(P). 
 
 
