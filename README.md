@@ -51,10 +51,11 @@ applying (some kind of) finite string transformation rules<br>
 to finite string inputs to derive any and all outputs.
 
 **The limits of Halt Deciders defined --- Axiom 2**<br>
-The only possible correct mapping that halt decider H(P)<br>
-can compute from its input P to the sequence of steps that P<br>
-actually specifies is P simulated by H according the operational<br>
-semantics of the language of computation of DD. 
+The only possible correct mapping that halt decider <br>
+H(P) can compute from its input P to the sequence of <br>
+steps that P actually specifies is P simulated by H <br>
+according the operational semantics of the language <br>
+of computation of DD. 
 
 All rebuttals require showing a correct mapping from a <br> 
 concrete instance of input to H(P) that specifies a different<br>  
