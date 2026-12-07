@@ -130,6 +130,11 @@ int HHH(ptr P);
 12 }
 ```
 
+The only possible correct mapping that HHH(DD) can compute<br>
+from its input DD to the sequence of steps of DD specified <br>
+by this input is DD simulated by HHH according to the<br>
+operational semantics of the language of computation of DD. 
+
 **Simulation Trace**<br>
 Line 11: main() invokes HHH(DD);<br>
 Line 03: DD calls HHH(DD); HHH simulates DD;<br>
