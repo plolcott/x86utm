@@ -140,7 +140,7 @@ int HHH(ptr P);
 06   return Halt_Status; 
 07 }
 08  
-09 void main()  
+09 int main()  
 10 {  
 11  HHH(DD);  
 12 }
