@@ -29,7 +29,23 @@ Thus we know that when halt decider H is acting as a pure<br>
 UTM that D simulated by H does derive the actual sequence of<br> 
 steps specified by input D while H continues to simulate D. 
 
+```
+typedef int (*ptr)();
+int HHH(ptr P); 
 
+01 int DD() 
+02 {
+03   int Halt_Status = HHH(DD); 
+04   if (Halt_Status)   
+05     HERE: goto HERE; 
+06   return Halt_Status; 
+07 }
+08  
+09 int main()  
+10 {  
+11  HHH(DD);  
+12 }
+```
 
 The above is from 22 years of primary research by  <br> 
 reverse-engineering from  first principles and has been <br> 
