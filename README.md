@@ -9,6 +9,13 @@ computed by algorithms only have their inputs as the their<br>
 entire basis. Anything and everything not encoded in this<br> 
 input must be excluded. 
 
+All Turing equivalent computations can be reduced to<br> 
+applying (some kind of) finite string transformation rules<br> 
+to finite string inputs to derive any and all outputs.
+
+All halt deciders are inherently required to apply inference
+steps to their 
+
 This shows how HHH(Infinite_Recursion) computes the <br>
 mapping from its input to the behavior that this source<br>
 specifies.
