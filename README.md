@@ -30,101 +30,6 @@ UTM that D simulated by H does derive the actual sequence of<br>
 steps specified by input D while H continues to simulate D. 
 
 
-This shows how HHH(Infinite_Recursion) computes the <br>
-mapping from its input to the behavior that this source<br>
-specifies.
-
-```
-_Infinite_Recursion()
-[00002076] 55             push ebp
-[00002077] 8bec           mov ebp,esp
-[00002079] e8f8ffffff     call 00002076
-[0000207e] 5d             pop ebp
-[0000207f] c3             ret
-Size in bytes:(0010) [0000207f]
-
-void Infinite_Recursion()
-{
-  Infinite_Recursion(); 
-  return;
-}
-```
-To compute the mapping from its input static finite <br>
-string of the C source code of Infinite_Recursion <br>
-C interpreter based termination analyzer HHH must <br>
-simulate Infinite_Recursion according to the <br>
-operational semantics of C and detect the repeating<br>
-state that cannot possibly reach the simulated final<br> 
-state of Infinite_Recursion. 
-
-**Every halt decider is only asked the question**<br>
-Does mapping computed by H from input finite string<br> 
-P to the actual behavior actually specified by<br> 
-this input finite string P reach its own final state? 
-
-**General Principle of Halt Deciders**<br>
-P simulated by HHH according to the operational<br> 
-semantics of the language of computation of P<br> 
-defines the only sequence of steps that can<br> 
-possibly be [CORRECTLY] computed from the input<br> 
-to HHH(P) to the behavior that this input P <br> 
-specifies.
-
-**The limits of Computation defined --- Axiom 1**<br>
-Turing equivalent Post canonical systems and semi-Thue<br> 
-systems are simplified and made generic as follows:<br> 
-All Turing equivalent computations can be reduced to<br> 
-applying (some kind of) finite string transformation rules<br> 
-to finite string inputs to derive any and all outputs.
-
-**The limits of Halt Deciders defined --- Axiom 2**<br>
-The only possible correct mapping that halt decider H(P)<br>
-can compute from its input P to the sequence of steps <br>
-that P actually specifies must be consistent with the <br>
-steps derived from P simulated by H according operational <br>
-semantics of the language of computation of P. 
-
-All rebuttals require showing a correct mapping from <br>
-a concrete instance of input to H(P) that specifies a <br>
-different sequence of steps than P simulated by H <br>
-according the operational semantics of the language of<br> 
-computation of P. This rebuttal cannot commit the strawman<br>
-deception of referring to the computed mapping from the <br>
-input of UTM(P). 
-
-
-**Decider Defined --- Axiom 2**<br>
-All decisions by anyone or anything inherently require<br> 
-applying inference steps that are relevant to a decision<br> 
-criteria.
-
-Ignoring this and defining deciders as black boxes<br> 
-does not make it go away. It merely hides important<br> 
-details.
-
-Axiom 2 is inherently required providing only the<br> 
-steps necessary to make any actual decision. Wild<br> 
-guesses that happen to be correct are excluded.
-
-Because of this the output of a Decider must come<br> 
-from only (finite string transformation / inference steps)<br> 
-to finite strings **as inputs** that are relevant to the<br> 
-decision criteria.
-
-**Halt Decider Defined --- Axiom 3** <br>
-For halt deciders relevance requires that these inference<br> 
-steps be restricted to the operational semantics of the<br> 
-language of computation of the input.
-
-Axiom 3 is also inherently required for halt deciders<br> 
-because they must examine behavior. If a halt decider<br> 
-merely counted the string length it would be using<br> 
-an irrelevant decision criteria.
-
-When axioms 1-3 are inherently true then they specify<br> 
-that the mapping from the input D to halt decider H(D)<br> 
-can be correctly computed on the basis of D simulated <br> 
-by H. 
 
 The above is from 28 years of primary research by  <br> 
 reverse-engineering from  first principles and has been <br> 
@@ -332,3 +237,101 @@ New slave_stack at:14e22a
 Local Halt Decider: Infinite Recursion Detected Simulation Stopped
 
 ```
+
+
+
+This shows how HHH(Infinite_Recursion) computes the <br>
+mapping from its input to the behavior that this source<br>
+specifies.
+
+```
+_Infinite_Recursion()
+[00002076] 55             push ebp
+[00002077] 8bec           mov ebp,esp
+[00002079] e8f8ffffff     call 00002076
+[0000207e] 5d             pop ebp
+[0000207f] c3             ret
+Size in bytes:(0010) [0000207f]
+
+void Infinite_Recursion()
+{
+  Infinite_Recursion(); 
+  return;
+}
+```
+To compute the mapping from its input static finite <br>
+string of the C source code of Infinite_Recursion <br>
+C interpreter based termination analyzer HHH must <br>
+simulate Infinite_Recursion according to the <br>
+operational semantics of C and detect the repeating<br>
+state that cannot possibly reach the simulated final<br> 
+state of Infinite_Recursion. 
+
+**Every halt decider is only asked the question**<br>
+Does mapping computed by H from input finite string<br> 
+P to the actual behavior actually specified by<br> 
+this input finite string P reach its own final state? 
+
+**General Principle of Halt Deciders**<br>
+P simulated by HHH according to the operational<br> 
+semantics of the language of computation of P<br> 
+defines the only sequence of steps that can<br> 
+possibly be [CORRECTLY] computed from the input<br> 
+to HHH(P) to the behavior that this input P <br> 
+specifies.
+
+**The limits of Computation defined --- Axiom 1**<br>
+Turing equivalent Post canonical systems and semi-Thue<br> 
+systems are simplified and made generic as follows:<br> 
+All Turing equivalent computations can be reduced to<br> 
+applying (some kind of) finite string transformation rules<br> 
+to finite string inputs to derive any and all outputs.
+
+**The limits of Halt Deciders defined --- Axiom 2**<br>
+The only possible correct mapping that halt decider H(P)<br>
+can compute from its input P to the sequence of steps <br>
+that P actually specifies must be consistent with the <br>
+steps derived from P simulated by H according operational <br>
+semantics of the language of computation of P. 
+
+All rebuttals require showing a correct mapping from <br>
+a concrete instance of input to H(P) that specifies a <br>
+different sequence of steps than P simulated by H <br>
+according the operational semantics of the language of<br> 
+computation of P. This rebuttal cannot commit the strawman<br>
+deception of referring to the computed mapping from the <br>
+input of UTM(P). 
+
+
+**Decider Defined --- Axiom 2**<br>
+All decisions by anyone or anything inherently require<br> 
+applying inference steps that are relevant to a decision<br> 
+criteria.
+
+Ignoring this and defining deciders as black boxes<br> 
+does not make it go away. It merely hides important<br> 
+details.
+
+Axiom 2 is inherently required providing only the<br> 
+steps necessary to make any actual decision. Wild<br> 
+guesses that happen to be correct are excluded.
+
+Because of this the output of a Decider must come<br> 
+from only (finite string transformation / inference steps)<br> 
+to finite strings **as inputs** that are relevant to the<br> 
+decision criteria.
+
+**Halt Decider Defined --- Axiom 3** <br>
+For halt deciders relevance requires that these inference<br> 
+steps be restricted to the operational semantics of the<br> 
+language of computation of the input.
+
+Axiom 3 is also inherently required for halt deciders<br> 
+because they must examine behavior. If a halt decider<br> 
+merely counted the string length it would be using<br> 
+an irrelevant decision criteria.
+
+When axioms 1-3 are inherently true then they specify<br> 
+that the mapping from the input D to halt decider H(D)<br> 
+can be correctly computed on the basis of D simulated <br> 
+by H. 
