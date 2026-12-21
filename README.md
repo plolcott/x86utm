@@ -27,7 +27,7 @@ decision criteria. This rules out wild guesses as decisions.
 
 P5: Halt deciders have the additional requirement that these<br> 
 inference steps must be according to the operational<br> 
-semantics of the language of the input. 
+semantics of the language of computation of the input. 
 
 P6: UTM's are defined to always derive the sequence of steps<br> 
 specified by their input according to the operational semantics <br> 
