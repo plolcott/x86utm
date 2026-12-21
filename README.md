@@ -4,6 +4,11 @@ Halting Problem proof to be concretely examined at the <br>
 level of the C programming language. Once fully specified <br> 
 concretely hidden assumptions are laid bare. 
 
+We start with the foundational notion that all functions<br> 
+computed by algorithms only have their inputs as the their<br> 
+entire basis. Anything and everything not encoded in this<br> 
+input must be excluded. 
+
 This shows how HHH(Infinite_Recursion) computes the <br>
 mapping from its input to the behavior that this source<br>
 specifies.
