@@ -1,34 +1,38 @@
+Please evaluate the following on the basis of the exact
+meaning of its words. 
+
 # x86utm operating system
-The x86UTM operating system enables every detail of the <br> 
+P1: The x86UTM operating system enables every detail of the <br> 
 Halting Problem proof to be concretely examined at the <br> 
 level of the C programming language. Once fully specified <br> 
 concretely then hidden assumptions are laid bare. 
 
-We start with the foundational notion that all functions<br> 
+P2: We start with the foundational notion that all functions<br> 
 computed by algorithms only have their inputs as the their<br> 
 entire basis. Anything and everything not encoded in this<br> 
 input must be excluded. 
 
-All Turing equivalent computations can be reduced to<br> 
+P3: All Turing equivalent computations can be reduced to<br> 
 applying (some kind of) finite string transformation rules<br> 
 to finite string inputs to derive any and all outputs.
 
-When any algorithm makes an accept / reject decision it is <br> 
+P4: When any algorithm makes an accept / reject decision it is <br> 
 inherently required to apply inference steps relevant to its <br> 
 decision criteria. This rules out wild guesses as decisions. 
 
-Halt deciders have the additional requirement that these<br> 
+P5: Halt deciders have the additional requirement that these<br> 
 inference steps must be according to the operational<br> 
 semantics of the language of the input. 
 
-UTM's are defined to always derive the sequence of steps<br> 
+P6: UTM's are defined to always derive the sequence of steps<br> 
 specified by their input according to the operational semantics <br> 
 of the language of computation of this input. 
 
-Thus we know that when halt decider H is acting as a pure<br> 
+P7: Thus we know that when halt decider H is acting as a pure<br> 
 UTM that D simulated by H does derive the actual sequence of<br> 
 steps specified by input D while H continues to simulate D. 
 
+CODE01: 
 ```
 typedef int (*ptr)();
 int HHH(ptr P); 
