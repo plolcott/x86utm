@@ -27,7 +27,7 @@ of the language of computation of this input.
 
 Thus we know that when halt decider H is acting as a pure<br> 
 UTM that D simulated by H does derive the actual sequence of<br> 
-steps specified by input D. 
+steps specified by input D while H continues to simulate D. 
 
 
 This shows how HHH(Infinite_Recursion) computes the <br>
