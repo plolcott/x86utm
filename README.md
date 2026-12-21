@@ -22,7 +22,7 @@ inference steps must be according to the operational<br>
 semantics of the language of the input. 
 
 UTM's are defined to always derive the sequence of steps<br> 
-specified by their input according to the operaitional semantics <br> 
+specified by their input according to the operational semantics <br> 
 of the language of computation of this input. 
 
 Thus we know that when halt decider H is acting as a pure<br> 
