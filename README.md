@@ -17,8 +17,8 @@ When any algorithm makes an accept / reject decision it is <br>
 inherently required to apply inference steps relevant to its <br> 
 decision criteria. This rules out wild guesses as decisions. 
 
-Halt deciders have the additional requirement that these
-inference steps must be according to the operational
+Halt deciders have the additional requirement that these<br> 
+inference steps must be according to the operational<br> 
 semantics of the language of the input. 
 
 
