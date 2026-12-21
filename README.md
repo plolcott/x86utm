@@ -25,9 +25,9 @@ UTM's are defined to always derive the sequence of steps<br>
 specified by their input according to the operaitional semantics <br> 
 of the language of computation of this input. 
 
-Thus we know that when halt decider H is acting as a pure UTM <br>  
-that D simulated by H does derive the actual sequence of steps<br> 
-specified by input D. 
+Thus we know that when halt decider H is acting as a pure<br> 
+UTM that D simulated by H does derive the actual sequence of<br> 
+steps specified by input D. 
 
 
 This shows how HHH(Infinite_Recursion) computes the <br>
