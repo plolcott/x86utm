@@ -1,5 +1,9 @@
 Please evaluate the following on the basis of the exact
-meaning of its words. 
+meaning of its words. Keep the exact words of each paragraph
+in memory at all times. When referencing anything that I said
+refer to its paragraph number and do not change any word for
+any reason. paraphrasing any of these words in any way is
+not allowed. 
 
 # x86utm operating system
 P1: The x86UTM operating system enables every detail of the <br> 
