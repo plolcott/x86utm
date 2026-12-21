@@ -2,7 +2,7 @@
 The x86UTM operating system enables every detail of the <br> 
 Halting Problem proof to be concretely examined at the <br> 
 level of the C programming language. Once fully specified <br> 
-concretely hidden assumptions are laid bare. 
+concretely then hidden assumptions are laid bare. 
 
 We start with the foundational notion that all functions<br> 
 computed by algorithms only have their inputs as the their<br> 
