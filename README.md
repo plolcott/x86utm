@@ -31,14 +31,11 @@ steps specified by input D while H continues to simulate D.
 
 
 
-The above is from 28 years of primary research by  <br> 
+The above is from 22 years of primary research by  <br> 
 reverse-engineering from  first principles and has been <br> 
 fully operational software for four years. Please pay <br> 
 very extremely close attention to every single detail.<br> 
 
-When we compute the mapping from input D to the actual<br> 
-behavior that D specifies AS AN INPUT then H(D) is <br> 
-computable even within the Halting Problem decider/input<br>pair.
 
 ====
 
@@ -335,3 +332,7 @@ When axioms 1-3 are inherently true then they specify<br>
 that the mapping from the input D to halt decider H(D)<br> 
 can be correctly computed on the basis of D simulated <br> 
 by H. 
+
+When we compute the mapping from input D to the actual<br> 
+behavior that D specifies AS AN INPUT then H(D) is <br> 
+computable even within the Halting Problem decider/input<br>pair.
