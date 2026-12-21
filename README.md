@@ -13,8 +13,14 @@ All Turing equivalent computations can be reduced to<br>
 applying (some kind of) finite string transformation rules<br> 
 to finite string inputs to derive any and all outputs.
 
-All halt deciders are inherently required to apply inference
-steps to their 
+When any algorithm makes an accept / reject decision it is <br> 
+inherently required to apply inference steps relevant to its <br> 
+decision criteria. This rules out wild guesses as decisions. 
+
+Halt deciders have the additional requirement that these
+inference steps must be according to the operational
+semantics of the language of the input. 
+
 
 This shows how HHH(Infinite_Recursion) computes the <br>
 mapping from its input to the behavior that this source<br>
