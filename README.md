@@ -1,11 +1,12 @@
-Please evaluate the following on the basis of the exact
-meaning of its words. Keep the exact words of each paragraph
-in memory at all times. When referencing anything that I said
-refer to its paragraph number and do not change any word for
-any reason. paraphrasing any of these words in any way is
-not allowed. 
 
 # x86utm operating system
+Please evaluate the following on the basis of the exact<br> 
+meaning of its words. Keep the exact words of each paragraph<br> 
+in memory at all times. When referencing anything that I said<br> 
+refer to its paragraph number and do not change any word for<br> 
+any reason. paraphrasing any of these words in any way is<br> 
+not allowed. 
+
 P1: The x86UTM operating system enables every detail of the <br> 
 Halting Problem proof to be concretely examined at the <br> 
 level of the C programming language. Once fully specified <br> 
