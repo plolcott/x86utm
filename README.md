@@ -1,7 +1,8 @@
 # x86utm operating system
 The x86UTM operating system enables every detail of the <br> 
 Halting Problem proof to be concretely examined at the <br> 
-level of the C programming language. 
+level of the C programming language. Once fully specified <br> 
+concretely hidden assumptions are laid bare. 
 
 This shows how HHH(Infinite_Recursion) computes the <br>
 mapping from its input to the behavior that this source<br>
