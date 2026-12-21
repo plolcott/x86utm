@@ -21,6 +21,14 @@ Halt deciders have the additional requirement that these<br>
 inference steps must be according to the operational<br> 
 semantics of the language of the input. 
 
+UTM's are defined to always derive the sequence of steps<br> 
+specified by their input according to the operaitional semantics <br> 
+of the language of computation of this input. 
+
+Thus we know that when halt decider H is acting as a pure UTM <br>  
+that D simulated by H does derive the actual sequence of steps<br> 
+specified by input D. 
+
 
 This shows how HHH(Infinite_Recursion) computes the <br>
 mapping from its input to the behavior that this source<br>
