@@ -82,23 +82,32 @@ DD is to be construed as a finite string of C source code of<br>
 a C function. HHH is to be construed as a C interpreter that<br>
 simulates C source code. HHH can simulate itself simulating<br> 
 DD if needed.
+
 ```
 typedef int (*ptr)();
-int HHH(ptr P); 
+int H(ptr P); 
 
-01 int DD() 
+01 int D() 
 02 {
-03   int Halt_Status = HHH(DD); 
+03   int Halt_Status = H(D); 
 04   if (Halt_Status)   
 05     HERE: goto HERE; 
 06   return Halt_Status; 
 07 }
-08  
-09 int main()  
-10 {  
-11  HHH(DD);  
+08  
+09 int main()  
+10 {  
+11  H(D);  
 12 }
-```
+
+There does not exist any implementation of C function
+H that ONLY simulates C function D according to the
+operational semantics of C such that the simulated C
+function D reaches its own simulated return statement
+in any N finite number of steps while D is being 
+simulated by H.
+
+
 
 
 **Simulation Trace**<br>
