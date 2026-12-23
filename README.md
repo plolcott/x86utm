@@ -1,5 +1,16 @@
 
 # x86utm operating system
+The x86UTM operating system enables every detail of the<br>
+Halting Problem proof to be concretely examined at the<br>
+level of the C programming language. Once fully specified<br>
+concretely as C then every hidden assumptions are laid bare.
+
+The following is from 22 years of primary research by  <br> 
+reverse-engineering from  first principles and has been <br> 
+fully operational software for four years. Please pay <br> 
+very extremely close attention to every single detail.<br> 
+
+
 Please evaluate the following on the basis of the exact<br> 
 meaning of its words. Keep the exact words of each paragraph<br> 
 in memory at all times. When referencing anything that I said<br> 
@@ -7,26 +18,26 @@ refer to its paragraph number and do not change any word for<br>
 any reason. Paraphrasing any of these words in any way is<br> 
 not allowed. 
 
-When partial halt function H is computed it only<br>
+P0: When partial halt function H is computed it only<br>
 has its finite string of input D as its entire <br>
 basis. Everything else must be excluded. This<br>
 requirement is anchored in the definition of<br>
 computable functions. 
 
-For partial halt decider H and input static finite <br>
+P1: For partial halt decider H and input static finite <br>
 string of source code D within a language of <br>
 computation D simulated by H necessarily always <br>
 provides actual the sequence of steps basis for <br>
 the halt decision. 
 
-The above is inherently correct on the basis<br>
+P2: The above is inherently correct on the basis<br>
 of the meaning of its words. While H acts<br>
 as a pure UTM and only simulates D according<br>
 to the operational semantics of its language<br>
 of computation the derived steps of D are<br>
 necessarily the correct basis for a halt decision. 
 
-Computed partial halt function H simulates input <br>
+P3: Computed partial halt function H simulates input <br>
 D until it correctly determines that the simulated <br>
 D cannot possibly reach its own simulated final state. 
 
@@ -34,33 +45,29 @@ D cannot possibly reach its own simulated final state.
 
 
 
-P1: The x86UTM operating system enables every detail of the<br>
-Halting Problem proof to be concretely examined at the<br>
-level of the C programming language. Once fully specified<br>
-concretely as C then every hidden assumptions are laid bare.
 
-P2: We start with the foundational notion that all functions<br> 
+P4: We start with the foundational notion that all functions<br> 
 computed by algorithms only have their inputs as the their<br> 
 entire basis. Anything and everything not encoded in this<br> 
 input must be excluded. 
 
-P3: All Turing equivalent computations can be reduced to<br> 
+P5: All Turing equivalent computations can be reduced to<br> 
 applying (some kind of) finite string transformation rules<br> 
 to finite string inputs to derive any and all outputs.
 
-P4: When any algorithm makes an accept / reject decision it is <br> 
+P6: When any algorithm makes an accept / reject decision it is <br> 
 inherently required to apply inference steps relevant to its <br> 
 decision criteria. This rules out wild guesses as decisions. 
 
-P5: Halt deciders have the additional requirement that these<br> 
+P7: Halt deciders have the additional requirement that these<br> 
 inference steps must be according to the operational<br> 
 semantics of the language of computation of the input. 
 
-P6: UTM's are defined to always derive the sequence of steps<br> 
+P8: UTM's are defined to always derive the sequence of steps<br> 
 specified by their input according to the operational semantics <br> 
 of the language of computation of this input. 
 
-P7: Thus we know that when halt decider H is acting as a pure<br> 
+P9: Thus we know that when halt decider H is acting as a pure<br> 
 UTM that D simulated by H does derive the actual sequence of<br> 
 steps specified by input D while H continues to simulate D. 
 
@@ -82,11 +89,6 @@ int HHH(ptr P);
 11  HHH(DD);  
 12 }
 ```
-
-The above is from 22 years of primary research by  <br> 
-reverse-engineering from  first principles and has been <br> 
-fully operational software for four years. Please pay <br> 
-very extremely close attention to every single detail.<br> 
 
 
 ====
@@ -126,16 +128,13 @@ int H(ptr P);
 10 {  
 11  H(D);  
 12 }
-
+```
 There does not exist any implementation of C function
 H that ONLY simulates C function D according to the
 operational semantics of C such that the simulated C
 function D reaches its own simulated return statement
 in any N finite number of steps while D is being 
 simulated by H.
-
-
-
 
 **Simulation Trace**<br>
 Line 11: main() invokes HHH(DD)<br>
