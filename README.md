@@ -132,6 +132,15 @@ int H(ptr P);
 11  H(D);  
 12 }
 ```
+**Simulation Trace**<br>
+Line 11: main() invokes H(D)<br>
+Line 03: D calls HHH(D); H simulates D<br>
+&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D ... 
+
+
+
 There does not exist any implementation of C function
 H that ONLY simulates C function D according to the
 operational semantics of C such that the simulated C
