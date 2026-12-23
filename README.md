@@ -7,6 +7,33 @@ refer to its paragraph number and do not change any word for<br>
 any reason. Paraphrasing any of these words in any way is<br> 
 not allowed. 
 
+When partial halt function H is computed it only<br>
+has its finite string of input D as its entire <br>
+basis. Everything else must be excluded. This<br>
+requirement is anchored in the definition of<br>
+computable functions. 
+
+For partial halt decider H and input static finite <br>
+string of source code D within a language of <br>
+computation D simulated by H necessarily always <br>
+provides actual the sequence of steps basis for <br>
+the halt decision. 
+
+The above is inherently correct on the basis<br>
+of the meaning of its words. While H acts<br>
+as a pure UTM and only simulates D according<br>
+to the operational semantics of its language<br>
+of computation the derived steps of D are<br>
+necessarily the correct basis for a halt decision. 
+
+Computed partial halt function H simulates input <br>
+D until it correctly determines that the simulated <br>
+D cannot possibly reach its own simulated final state. 
+
+
+
+
+
 P1: The x86UTM operating system enables every detail of the<br>
 Halting Problem proof to be concretely examined at the<br>
 level of the C programming language. Once fully specified<br>
