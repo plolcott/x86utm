@@ -38,6 +38,30 @@ P3: Computed partial halt function H simulates input D until it<br>
 correctly determines that the simulated D cannot possibly reach<br>
 its own simulated final state. 
 
+```
+typedef int (*ptr)();
+int H(ptr P); 
+
+01 int D() 
+02 {
+03   int Halt_Status = H(D); 
+04   if (Halt_Status)   
+05     HERE: goto HERE; 
+06   return Halt_Status; 
+07 }
+08  
+09 int main()  
+10 {  
+11  H(D);  
+12 }
+```
+**Simulation Trace**<br>
+Line 11: main() invokes H(D)<br>
+Line 03: D calls H(D); H simulates D<br>
+&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D ... 
+
 
 
 
@@ -114,30 +138,6 @@ DD is to be construed as a finite string of C source code of<br>
 a C function. HHH is to be construed as a C interpreter that<br>
 simulates C source code. HHH can simulate itself simulating<br> 
 DD if needed.
-
-```
-typedef int (*ptr)();
-int H(ptr P); 
-
-01 int D() 
-02 {
-03   int Halt_Status = H(D); 
-04   if (Halt_Status)   
-05     HERE: goto HERE; 
-06   return Halt_Status; 
-07 }
-08  
-09 int main()  
-10 {  
-11  H(D);  
-12 }
-```
-**Simulation Trace**<br>
-Line 11: main() invokes H(D)<br>
-Line 03: D calls H(D); H simulates D<br>
-&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D ... 
 
 
 
