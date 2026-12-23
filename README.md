@@ -25,10 +25,9 @@ requirement is anchored in the definition of<br>
 computable functions. 
 
 P1: For partial halt decider H and input static finite <br>
-string of source code D within a language of <br>
-computation D simulated by H necessarily always <br>
-provides actual the sequence of steps basis for <br>
-the halt decision. 
+string of source code D within a language of computation<br> 
+D simulated by H necessarily always provides actual the<br> 
+sequence of steps basis for the halt decision. 
 
 P2: The above is inherently correct on the basis<br>
 of the meaning of its words. While H acts<br>
