@@ -29,16 +29,14 @@ of source code D within a language of computation D simulated<br>
 by H necessarily always provides actual the sequence of steps<br> 
 basis for the halt decision. 
 
-P2: The above is inherently correct on the basis<br>
-of the meaning of its words. While H acts<br>
-as a pure UTM and only simulates D according<br>
-to the operational semantics of its language<br>
-of computation the derived steps of D are<br>
-necessarily the correct basis for a halt decision. 
+P2: The above is inherently correct on the basis of the meaning<br> 
+of its words. While H acts as a pure UTM and only simulates D<br> 
+according to the operational semantics of its language of computation<br> 
+the derived steps of D are necessarily the correct basis for a halt decision. 
 
-P3: Computed partial halt function H simulates input <br>
-D until it correctly determines that the simulated <br>
-D cannot possibly reach its own simulated final state. 
+P3: Computed partial halt function H simulates input D until it<br>
+correctly determines that the simulated D cannot possibly reach<br>
+its own simulated final state. 
 
 
 
