@@ -85,6 +85,12 @@ int HHH(ptr P);
 11  HHH(DD);  
 12 }
 ```
+**Simulation Trace**<br>
+Line 11: main() invokes HHH(DD)<br>
+Line 03: DD calls HHH(DD); HHH simulates DD<br>
+&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD ... 
 
 
 ====
@@ -132,12 +138,6 @@ function D reaches its own simulated return statement
 in any N finite number of steps while D is being 
 simulated by H.
 
-**Simulation Trace**<br>
-Line 11: main() invokes HHH(DD)<br>
-Line 03: DD calls HHH(DD); HHH simulates DD<br>
-&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: DD calls HHH(DD); HHH simulates DD ... 
 
 A simulating halt decider H simulates its input D <br>
 until it correctly detects a repeating state that <br>
