@@ -18,11 +18,10 @@ refer to its paragraph number and do not change any word for<br>
 any reason. Paraphrasing any of these words in any way is<br> 
 not allowed. 
 
-P0: When partial halt function H is computed it only<br>
-has its finite string of input D as its entire <br>
-basis. Everything else must be excluded. This<br>
-requirement is anchored in the definition of<br>
-computable functions. 
+P0: When partial halt function H is computed it only has <br>
+its finite string of input D as its entire basis. Everything<br> 
+else must be excluded. This requirement is anchored in the<br> 
+definition of computable functions. 
 
 P1: For partial halt decider H and input static finite string<br> 
 of source code D within a language of computation D simulated<br> 
