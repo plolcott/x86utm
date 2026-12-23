@@ -134,7 +134,7 @@ int H(ptr P);
 ```
 **Simulation Trace**<br>
 Line 11: main() invokes H(D)<br>
-Line 03: D calls HHH(D); H simulates D<br>
+Line 03: D calls H(D); H simulates D<br>
 &nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line 03: D calls H(D); H simulates D ... 
