@@ -20,6 +20,7 @@ not allowed.
 
 P0: When partial halt function H is computed it only has <br>
 its finite string of input D as its entire basis. Everything<br> 
+that can be derived from this input is included, everything<br> 
 else must be excluded. This requirement is anchored in the<br> 
 definition of computable functions. 
 
