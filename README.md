@@ -34,6 +34,8 @@ semantic halt property according to the operational
 semantics of its input finite string of source-code
 within its language of computation. 
 
+So the HP proof is refuted on the basis that it does not even attempt to compute the semantic halt property of its static finite string of input according to the inherent requirements of this computation. 
+
 My x86utm system concretely encodes these steps as fully operational software for four years.
 
 
