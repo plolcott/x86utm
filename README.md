@@ -27,6 +27,17 @@ Deciders apply finite-string transformation/inference steps (relevant to their d
 **AXIOM 3 — HALT DECIDERS DEFINED**<br> 
 Halt deciders restrict these inference steps to the operational semantics of the language of computation of the input.
 
+The HP proof fails to correctly obtain the semantic
+halt property of its static finite string input because
+it fails to apply the inference steps relevant to this
+semantic halt property according to the operational
+semantics of its input finite string of source-code
+within its language of computation. 
+
+My x86utm system concretely encodes these steps as fully operational software for four years.
+
+
+
 P0: When partial halt function H is computed it only has <br>
 its finite string of input D as its entire basis. Everything<br> 
 that can be derived from this input is included, everything<br> 
