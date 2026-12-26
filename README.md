@@ -18,6 +18,15 @@ refer to its paragraph number and do not change any word for<br>
 any reason. Paraphrasing any of these words in any way is<br> 
 not allowed. 
 
+**AXIOM 1 — LIMITS OF COMPUTATION DEFINED**<br>
+All Turing-equivalent computations can be reduced to applying finite-string transformation rules applied to static finite strings as inputs.
+
+**AXIOM 2 — DECIDERS DEFINED**<br>
+Deciders apply finite-string transformation/inference steps (relevant to their decision criterion) to their finite strings as inputs.
+
+**AXIOM 3 — HALT DECIDERS DEFINED**<br> 
+Halt deciders restrict these inference steps to the operational semantics of the language of computation of the input.
+
 P0: When partial halt function H is computed it only has <br>
 its finite string of input D as its entire basis. Everything<br> 
 that can be derived from this input is included, everything<br> 
