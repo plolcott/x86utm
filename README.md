@@ -216,6 +216,9 @@ q0 Wm ⊢* Ĥq0 Wm Wm ⊢* Ĥ.qn // reject state<br>
 Ĥ.q0 ⟨Ĥ⟩ ⊢* Ĥ.embedded_H ⟨Ĥ⟩ ⟨Ĥ⟩ ⊢* Ĥ.∞, // loops <br>
 Ĥ.q0 ⟨Ĥ⟩ ⊢* Ĥ.embedded_H ⟨Ĥ⟩ ⟨Ĥ⟩ ⊢* Ĥ.qn // reject state<br>
 
+When Ĥ.q0 invokes Ĥ.embedded_H this is equivalent 
+to int main()) { DD(); } // calling HHH(DD) 
+
 ⟨Ĥ⟩ more conventionally shows that Ĥ is taking its <br>
 own finite string machine description as its input.<br>
 
