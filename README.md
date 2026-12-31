@@ -27,6 +27,13 @@ Deciders apply finite-string transformation/inference steps (relevant to their d
 **AXIOM 3 — HALT DECIDERS DEFINED**<br> 
 Halt deciders restrict these inference steps to the operational semantics of the language of computation of the input.
 
+**AXIOM 4Simulating Halt Decider Defined**<br>
+Input D is the source code of a language of computation.<br>
+D is correctly simulated by simulating halt decider H <br>
+until H correctly determines that D cannot possibly reach <br>
+its final state while being correctly simulated by H.
+
+
 The HP proof fails to correctly obtain the semantic
 halt property of its static finite string input because
 it fails to apply the inference steps relevant to this
@@ -142,14 +149,6 @@ Line 03: DD calls HHH(DD); HHH simulates DD<br>
 
 ====
 
-
-
-
-**Simulating Halt Decider Defined --- Axiom 4**<br>
-Input D is the source code of a language of computation.<br>
-D is correctly simulated by simulating halt decider H <br>
-until H correctly determines that D cannot possibly reach <br>
-its final state while being correctly simulated by H.
 
 **Concretely applied to the HHH/DD decider/input pair**<br> 
 DD is simulated by HHH according to the operational<br>
